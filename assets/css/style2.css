@@ -1,0 +1,85 @@
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-image: url('../img/background.jpg');
+    background-position: left 15px center; 
+    background-size: contain;
+}
+
+.main  {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 95vh;
+}
+
+.sales{
+    font-size: 20px;
+    text-align: center;
+    margin-top: 2vh;
+    text-align: center;
+}
+
+.stickers{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    margin-top: 10vh;
+    margin-left: 40vh;
+    grid-template-rows: (4, 1fr);
+}
+
+.sticker1{
+    width: 35vh;
+    justify-content: center;
+}
+
+.bowserimg{
+    width: 30vh;
+    padding: 0.5rem;
+    margin: 0.5rem;
+}
+
+.sticker2{
+    width: 35vh;
+}
+
+.turttleimg{
+    width: 30vh;
+    padding: 0.5rem;
+    margin: 0.5rem;
+}
+
+.sticker3{
+    width: 35vh;
+}
+
+.estrellaimg{
+    width: 30vh;
+    height: 30vh;
+    padding: 0.5rem;
+    margin: 0.5rem;
+}
+
+.field1{
+    font-size: 15px;
+    margin-top: 5vh;
+    justify-content: center;
+    text-align: center;
+}
+
+.button{
+    font-size: 15px;
+    margin-top: 3vh;
+    justify-content: center;
+    margin-left: 107vh
+}
+
+.h3{
+    text-align: center;
+    justify-content: center;
+}
+
+.input{
+    text-align: center;
+    width: 34vh;
+}
