@@ -1,5 +1,5 @@
 body{
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     background-color: rgb(1, 30, 56);
 }
 
@@ -31,7 +31,7 @@ main  {
     padding: 0.5rem;
 }
 
-.login{
+.button{
     display: flex;
     margin-top: 1vh;
     justify-content: center;

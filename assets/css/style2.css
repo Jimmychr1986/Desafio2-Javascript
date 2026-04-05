@@ -22,10 +22,11 @@ body{
 .stickers{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 1fr);
     justify-content: center;
     margin-top: 10vh;
     margin-left: 40vh;
-    grid-template-rows: (4, 1fr);
+
 }
 
 .sticker1{
